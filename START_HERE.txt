@@ -1,0 +1,4 @@
+EXCEL PRACTICAL INTERVIEW PREPARATION
+50 exercises | 11 chapters | Basic to advanced
+
+Extract this ZIP into one folder. Open Excel_Practical_Questions.xlsx in desktop Excel. Keep the CSV beside it. Attempt each question independently using a disposable copy. Then compare your results with the worked solutions and question/formula reference. Restore source data between exercises. The data are synthetic. For Q41 name the histogram Age Distribution. Only Q39 requires numeric data labels. See the repository README for updates.
